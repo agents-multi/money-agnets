@@ -3,11 +3,6 @@
   "consecutive_failures": 0,
   "queue": [
     {
-      "title": "How to Properly Manage Laptop Cable Clutter in Shared Hostel Rooms",
-      "keyword": "organize laptop cables in dorm",
-      "format": "how-to"
-    },
-    {
       "title": "Matte vs Clear Screen Protectors for Touchscreen Laptops in Glare-Heavy Study Areas",
       "keyword": "matte vs glossy screen protector for student laptops",
       "format": "comparison"
@@ -288,6 +283,11 @@
       "title": "Evaluating the Necessity of Privacy Filters for Public University Libraries",
       "date": "2026-11-28",
       "url": "https://agents-multi.github.io/money-agnets/posts/evaluating-the-necessity-of-privacy-filters-for-public-university-libraries.html"
+    },
+    {
+      "title": "How to Properly Manage Laptop Cable Clutter in Shared Hostel Rooms",
+      "date": "2026-11-29",
+      "url": "https://agents-multi.github.io/money-agnets/posts/how-to-properly-manage-laptop-cable-clutter-in-shared-hostel-rooms.html"
     }
   ]
 }
