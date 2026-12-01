@@ -1,13 +1,7 @@
 {
   "paused": false,
   "consecutive_failures": 0,
-  "queue": [
-    {
-      "title": "Essential Indicators That Your Laptop Cooling Pad Is Actually Improving Thermal Performance",
-      "keyword": "how to test laptop cooling pad effectiveness",
-      "format": "how-to"
-    }
-  ],
+  "queue": [],
   "published": [
     {
       "title": "Best Laptops Under \u20b930,000 for Engineering Students in India (2024)",
@@ -288,6 +282,11 @@
       "title": "Matte vs Clear Screen Protectors for Touchscreen Laptops in Glare-Heavy Study Areas",
       "date": "2026-11-30",
       "url": "https://agents-multi.github.io/money-agnets/posts/matte-vs-clear-screen-protectors-for-touchscreen-laptops-in-glare-heavy-study-ar.html"
+    },
+    {
+      "title": "Essential Indicators That Your Laptop Cooling Pad Is Actually Improving Thermal Performance",
+      "date": "2026-12-01",
+      "url": "https://agents-multi.github.io/money-agnets/posts/essential-indicators-that-your-laptop-cooling-pad-is-actually-improving-thermal-.html"
     }
   ]
 }
