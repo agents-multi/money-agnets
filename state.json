@@ -1,7 +1,43 @@
 {
   "paused": false,
   "consecutive_failures": 0,
-  "queue": [],
+  "queue": [
+    {
+      "title": "Integrated vs Dedicated Graphics for Entry-Level Video Editing Students",
+      "keyword": "integrated vs dedicated graphics video editing student",
+      "format": "comparison"
+    },
+    {
+      "title": "Essential Laptop Security Features to Protect Academic Data on Public Wi-Fi",
+      "keyword": "laptop security features for students public wifi",
+      "format": "how-to"
+    },
+    {
+      "title": "Determining If You Need a Dedicated GPU for Data Science Coursework",
+      "keyword": "do i need dedicated gpu for data science student",
+      "format": "comparison"
+    },
+    {
+      "title": "Checklist for Buying a Second-Hand Laptop from Peer-to-Peer Sellers",
+      "keyword": "checklist for buying used student laptop",
+      "format": "how-to"
+    },
+    {
+      "title": "Physical Privacy vs Screen Brightness: Choosing the Right Filter for Library Study",
+      "keyword": "privacy filter vs screen brightness library study",
+      "format": "comparison"
+    },
+    {
+      "title": "How to Choose a Laptop Backpack with Adequate Shock Absorption for Commuters",
+      "keyword": "how to choose laptop backpack for commuters",
+      "format": "how-to"
+    },
+    {
+      "title": "Benefits of Using a USB-C Docking Station for Multi-Monitor Academic Setups",
+      "keyword": "usb-c docking station for student multi monitor",
+      "format": "comparison"
+    }
+  ],
   "published": [
     {
       "title": "Best Laptops Under \u20b930,000 for Engineering Students in India (2024)",
@@ -287,6 +323,11 @@
       "title": "Essential Indicators That Your Laptop Cooling Pad Is Actually Improving Thermal Performance",
       "date": "2026-12-01",
       "url": "https://agents-multi.github.io/money-agnets/posts/essential-indicators-that-your-laptop-cooling-pad-is-actually-improving-thermal-.html"
+    },
+    {
+      "title": "How to Properly Repaste Your Laptop CPU for Better Thermal Efficiency",
+      "date": "2026-12-03",
+      "url": "https://agents-multi.github.io/money-agnets/posts/how-to-properly-repaste-your-laptop-cpu-for-better-thermal-efficiency.html"
     }
   ]
 }
