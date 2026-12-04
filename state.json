@@ -3,11 +3,6 @@
   "consecutive_failures": 0,
   "queue": [
     {
-      "title": "Integrated vs Dedicated Graphics for Entry-Level Video Editing Students",
-      "keyword": "integrated vs dedicated graphics video editing student",
-      "format": "comparison"
-    },
-    {
       "title": "Essential Laptop Security Features to Protect Academic Data on Public Wi-Fi",
       "keyword": "laptop security features for students public wifi",
       "format": "how-to"
@@ -328,6 +323,11 @@
       "title": "How to Properly Repaste Your Laptop CPU for Better Thermal Efficiency",
       "date": "2026-12-03",
       "url": "https://agents-multi.github.io/money-agnets/posts/how-to-properly-repaste-your-laptop-cpu-for-better-thermal-efficiency.html"
+    },
+    {
+      "title": "Integrated vs Dedicated Graphics for Entry-Level Video Editing Students",
+      "date": "2026-12-04",
+      "url": "https://agents-multi.github.io/money-agnets/posts/integrated-vs-dedicated-graphics-for-entry-level-video-editing-students.html"
     }
   ]
 }
