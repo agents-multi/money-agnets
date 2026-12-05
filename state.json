@@ -3,11 +3,6 @@
   "consecutive_failures": 0,
   "queue": [
     {
-      "title": "Essential Laptop Security Features to Protect Academic Data on Public Wi-Fi",
-      "keyword": "laptop security features for students public wifi",
-      "format": "how-to"
-    },
-    {
       "title": "Determining If You Need a Dedicated GPU for Data Science Coursework",
       "keyword": "do i need dedicated gpu for data science student",
       "format": "comparison"
@@ -328,6 +323,11 @@
       "title": "Integrated vs Dedicated Graphics for Entry-Level Video Editing Students",
       "date": "2026-12-04",
       "url": "https://agents-multi.github.io/money-agnets/posts/integrated-vs-dedicated-graphics-for-entry-level-video-editing-students.html"
+    },
+    {
+      "title": "Essential Laptop Security Features to Protect Academic Data on Public Wi-Fi",
+      "date": "2026-12-05",
+      "url": "https://agents-multi.github.io/money-agnets/posts/essential-laptop-security-features-to-protect-academic-data-on-public-wi-fi.html"
     }
   ]
 }
