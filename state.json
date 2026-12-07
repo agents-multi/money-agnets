@@ -1,12 +1,7 @@
 {
   "paused": false,
-  "consecutive_failures": 0,
+  "consecutive_failures": 1,
   "queue": [
-    {
-      "title": "Checklist for Buying a Second-Hand Laptop from Peer-to-Peer Sellers",
-      "keyword": "checklist for buying used student laptop",
-      "format": "how-to"
-    },
     {
       "title": "Physical Privacy vs Screen Brightness: Choosing the Right Filter for Library Study",
       "keyword": "privacy filter vs screen brightness library study",
