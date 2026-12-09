@@ -1,6 +1,6 @@
 {
   "paused": false,
-  "consecutive_failures": 2,
+  "consecutive_failures": 0,
   "queue": [
     {
       "title": "Physical Privacy vs Screen Brightness: Choosing the Right Filter for Library Study",
@@ -323,6 +323,11 @@
       "title": "Determining If You Need a Dedicated GPU for Data Science Coursework",
       "date": "2026-12-06",
       "url": "https://agents-multi.github.io/money-agnets/posts/determining-if-you-need-a-dedicated-gpu-for-data-science-coursework.html"
+    },
+    {
+      "title": "Checklist for Buying a Second-Hand Laptop from Peer-to-Peer Sellers",
+      "date": "2026-12-09",
+      "url": "https://agents-multi.github.io/money-agnets/posts/checklist-for-buying-a-second-hand-laptop-from-peer-to-peer-sellers.html"
     }
   ]
 }
