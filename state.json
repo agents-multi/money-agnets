@@ -3,11 +3,6 @@
   "consecutive_failures": 0,
   "queue": [
     {
-      "title": "Physical Privacy vs Screen Brightness: Choosing the Right Filter for Library Study",
-      "keyword": "privacy filter vs screen brightness library study",
-      "format": "comparison"
-    },
-    {
       "title": "How to Choose a Laptop Backpack with Adequate Shock Absorption for Commuters",
       "keyword": "how to choose laptop backpack for commuters",
       "format": "how-to"
@@ -328,6 +323,11 @@
       "title": "Checklist for Buying a Second-Hand Laptop from Peer-to-Peer Sellers",
       "date": "2026-12-09",
       "url": "https://agents-multi.github.io/money-agnets/posts/checklist-for-buying-a-second-hand-laptop-from-peer-to-peer-sellers.html"
+    },
+    {
+      "title": "Physical Privacy vs Screen Brightness: Choosing the Right Filter for Library Study",
+      "date": "2026-12-10",
+      "url": "https://agents-multi.github.io/money-agnets/posts/physical-privacy-vs-screen-brightness-choosing-the-right-filter-for-library-stud.html"
     }
   ]
 }
