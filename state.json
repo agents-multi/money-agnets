@@ -3,11 +3,6 @@
   "consecutive_failures": 0,
   "queue": [
     {
-      "title": "How to Choose a Laptop Backpack with Adequate Shock Absorption for Commuters",
-      "keyword": "how to choose laptop backpack for commuters",
-      "format": "how-to"
-    },
-    {
       "title": "Benefits of Using a USB-C Docking Station for Multi-Monitor Academic Setups",
       "keyword": "usb-c docking station for student multi monitor",
       "format": "comparison"
@@ -328,6 +323,11 @@
       "title": "Physical Privacy vs Screen Brightness: Choosing the Right Filter for Library Study",
       "date": "2026-12-10",
       "url": "https://agents-multi.github.io/money-agnets/posts/physical-privacy-vs-screen-brightness-choosing-the-right-filter-for-library-stud.html"
+    },
+    {
+      "title": "How to Choose a Laptop Backpack with Adequate Shock Absorption for Commuters",
+      "date": "2026-12-11",
+      "url": "https://agents-multi.github.io/money-agnets/posts/how-to-choose-a-laptop-backpack-with-adequate-shock-absorption-for-commuters.html"
     }
   ]
 }
