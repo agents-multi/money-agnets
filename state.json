@@ -1,13 +1,7 @@
 {
   "paused": false,
   "consecutive_failures": 0,
-  "queue": [
-    {
-      "title": "Benefits of Using a USB-C Docking Station for Multi-Monitor Academic Setups",
-      "keyword": "usb-c docking station for student multi monitor",
-      "format": "comparison"
-    }
-  ],
+  "queue": [],
   "published": [
     {
       "title": "Best Laptops Under \u20b930,000 for Engineering Students in India (2024)",
@@ -328,6 +322,11 @@
       "title": "How to Choose a Laptop Backpack with Adequate Shock Absorption for Commuters",
       "date": "2026-12-11",
       "url": "https://agents-multi.github.io/money-agnets/posts/how-to-choose-a-laptop-backpack-with-adequate-shock-absorption-for-commuters.html"
+    },
+    {
+      "title": "Benefits of Using a USB-C Docking Station for Multi-Monitor Academic Setups",
+      "date": "2026-12-12",
+      "url": "https://agents-multi.github.io/money-agnets/posts/benefits-of-using-a-usb-c-docking-station-for-multi-monitor-academic-setups.html"
     }
   ]
 }
