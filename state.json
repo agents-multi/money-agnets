@@ -3,11 +3,6 @@
   "consecutive_failures": 0,
   "queue": [
     {
-      "title": "Choosing Between Laptop Skins and Protective Hard Shells for Daily Campus Transport",
-      "keyword": "laptop skin vs hard shell case for students",
-      "format": "comparison"
-    },
-    {
       "title": "The Essential Guide to Laptop Maintenance in Humid and Dusty Indian Climates",
       "keyword": "how to protect laptop from dust and humidity in india",
       "format": "how-to"
@@ -368,6 +363,11 @@
       "title": "How to Properly Manage Laptop Charging Cycles to Prevent Battery Degradation in Hostels",
       "date": "2026-12-13",
       "url": "https://agents-multi.github.io/money-agnets/posts/how-to-properly-manage-laptop-charging-cycles-to-prevent-battery-degradation-in-.html"
+    },
+    {
+      "title": "Choosing Between Laptop Skins and Protective Hard Shells for Daily Campus Transport",
+      "date": "2026-12-14",
+      "url": "https://agents-multi.github.io/money-agnets/posts/choosing-between-laptop-skins-and-protective-hard-shells-for-daily-campus-transp.html"
     }
   ]
 }
