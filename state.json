@@ -3,11 +3,6 @@
   "consecutive_failures": 0,
   "queue": [
     {
-      "title": "How to Determine if Your Student Laptop Needs a Storage Upgrade or Cloud Expansion",
-      "keyword": "ssd upgrade vs cloud storage for students",
-      "format": "comparison"
-    },
-    {
       "title": "Key Features to Look for in Laptop Mice for Students With Repetitive Strain Concerns",
       "keyword": "ergonomic mouse for students",
       "format": "how-to"
@@ -368,6 +363,11 @@
       "title": "The Essential Guide to Laptop Maintenance in Humid and Dusty Indian Climates",
       "date": "2026-12-16",
       "url": "https://agents-multi.github.io/money-agnets/posts/the-essential-guide-to-laptop-maintenance-in-humid-and-dusty-indian-climates.html"
+    },
+    {
+      "title": "How to Determine if Your Student Laptop Needs a Storage Upgrade or Cloud Expansion",
+      "date": "2026-12-16",
+      "url": "https://agents-multi.github.io/money-agnets/posts/how-to-determine-if-your-student-laptop-needs-a-storage-upgrade-or-cloud-expansi.html"
     }
   ]
 }
