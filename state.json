@@ -3,11 +3,6 @@
   "consecutive_failures": 0,
   "queue": [
     {
-      "title": "Wired vs Wireless Keyboards: Which Setup Best Suits Compact Student Study Spaces",
-      "keyword": "wired vs wireless keyboard for hostel desk",
-      "format": "comparison"
-    },
-    {
       "title": "How to Safely Transport Your Laptop During Intercity Commutes Between Home and Campus",
       "keyword": "how to travel with a laptop safely",
       "format": "how-to"
@@ -368,6 +363,11 @@
       "title": "Key Features to Look for in Laptop Mice for Students With Repetitive Strain Concerns",
       "date": "2026-12-17",
       "url": "https://agents-multi.github.io/money-agnets/posts/key-features-to-look-for-in-laptop-mice-for-students-with-repetitive-strain-conc.html"
+    },
+    {
+      "title": "Wired vs Wireless Keyboards: Which Setup Best Suits Compact Student Study Spaces",
+      "date": "2026-12-18",
+      "url": "https://agents-multi.github.io/money-agnets/posts/wired-vs-wireless-keyboards-which-setup-best-suits-compact-student-study-spaces.html"
     }
   ]
 }
