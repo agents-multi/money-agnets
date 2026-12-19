@@ -3,11 +3,6 @@
   "consecutive_failures": 0,
   "queue": [
     {
-      "title": "How to Safely Transport Your Laptop During Intercity Commutes Between Home and Campus",
-      "keyword": "how to travel with a laptop safely",
-      "format": "how-to"
-    },
-    {
       "title": "Integrated vs Dedicated Graphics: What Architecture Students Actually Need",
       "keyword": "laptop graphics card requirements for architecture students",
       "format": "comparison"
@@ -368,6 +363,11 @@
       "title": "Wired vs Wireless Keyboards: Which Setup Best Suits Compact Student Study Spaces",
       "date": "2026-12-18",
       "url": "https://agents-multi.github.io/money-agnets/posts/wired-vs-wireless-keyboards-which-setup-best-suits-compact-student-study-spaces.html"
+    },
+    {
+      "title": "How to Safely Transport Your Laptop During Intercity Commutes Between Home and Campus",
+      "date": "2026-12-19",
+      "url": "https://agents-multi.github.io/money-agnets/posts/how-to-safely-transport-your-laptop-during-intercity-commutes-between-home-and-c.html"
     }
   ]
 }
