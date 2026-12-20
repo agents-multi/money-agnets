@@ -1,13 +1,7 @@
 {
   "paused": false,
-  "consecutive_failures": 0,
-  "queue": [
-    {
-      "title": "Integrated vs Dedicated Graphics: What Architecture Students Actually Need",
-      "keyword": "laptop graphics card requirements for architecture students",
-      "format": "comparison"
-    }
-  ],
+  "consecutive_failures": 1,
+  "queue": [],
   "published": [
     {
       "title": "Best Laptops Under \u20b930,000 for Engineering Students in India (2024)",

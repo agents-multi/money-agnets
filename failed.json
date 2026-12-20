@@ -1,1 +1,12 @@
-[]
+[
+  {
+    "topic": {
+      "title": "Integrated vs Dedicated Graphics: What Architecture Students Actually Need",
+      "keyword": "laptop graphics card requirements for architecture students",
+      "format": "comparison"
+    },
+    "attempts": 1,
+    "error": "QA rejected after retries: Recommended Dell Inspiron for architecture (it is a consumer/home-office line, not a professional workstation line); Recommended HP Pavilion for architecture (it is an entry-level consumer line, not built for the thermal demands of architectural rendering); Content is overly generic and lacks specific, verifiable hardware advice, leaning on low-quality affiliate suggestions; The term 'high-end integrated graphics' is misleading in the context of professional architectural software requirements; Contains invented facts, prices, or specs. Remove them.",
+    "date": "2026-12-20"
+  }
+]
