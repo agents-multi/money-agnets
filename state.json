@@ -1,6 +1,6 @@
 {
   "paused": false,
-  "consecutive_failures": 1,
+  "consecutive_failures": 0,
   "queue": [],
   "published": [
     {
@@ -362,6 +362,11 @@
       "title": "How to Safely Transport Your Laptop During Intercity Commutes Between Home and Campus",
       "date": "2026-12-19",
       "url": "https://agents-multi.github.io/money-agnets/posts/how-to-safely-transport-your-laptop-during-intercity-commutes-between-home-and-c.html"
+    },
+    {
+      "title": "Integrated vs Dedicated Graphics: What Architecture Students Actually Need",
+      "date": "2026-12-21",
+      "url": "https://agents-multi.github.io/money-agnets/posts/integrated-vs-dedicated-graphics-what-architecture-students-actually-need.html"
     }
   ]
 }
