@@ -3,11 +3,6 @@
   "consecutive_failures": 0,
   "queue": [
     {
-      "title": "How to Safely Transport a Laptop in an Indian Monsoon to Prevent Internal Moisture Damage",
-      "keyword": "protecting laptop from rain during commute",
-      "format": "how-to"
-    },
-    {
       "title": "Internal SSD vs External SSD for Students Running Out of Storage",
       "keyword": "internal vs external ssd for students",
       "format": "comparison"
@@ -408,6 +403,11 @@
       "title": "Choosing Between Laptop Cooling Pads and Stands for Long Study Sessions",
       "date": "2026-12-22",
       "url": "https://agents-multi.github.io/money-agnets/posts/choosing-between-laptop-cooling-pads-and-stands-for-long-study-sessions.html"
+    },
+    {
+      "title": "How to Safely Transport a Laptop in an Indian Monsoon to Prevent Internal Moisture Damage",
+      "date": "2026-12-23",
+      "url": "https://agents-multi.github.io/money-agnets/posts/how-to-safely-transport-a-laptop-in-an-indian-monsoon-to-prevent-internal-moistu.html"
     }
   ]
 }
