@@ -3,11 +3,6 @@
   "consecutive_failures": 0,
   "queue": [
     {
-      "title": "Internal SSD vs External SSD for Students Running Out of Storage",
-      "keyword": "internal vs external ssd for students",
-      "format": "comparison"
-    },
-    {
       "title": "What Hardware Specs Actually Matter for Coding Students on a Budget",
       "keyword": "best laptop specs for programming students",
       "format": "how-to"
@@ -408,6 +403,11 @@
       "title": "How to Safely Transport a Laptop in an Indian Monsoon to Prevent Internal Moisture Damage",
       "date": "2026-12-23",
       "url": "https://agents-multi.github.io/money-agnets/posts/how-to-safely-transport-a-laptop-in-an-indian-monsoon-to-prevent-internal-moistu.html"
+    },
+    {
+      "title": "Internal SSD vs External SSD for Students Running Out of Storage",
+      "date": "2026-12-24",
+      "url": "https://agents-multi.github.io/money-agnets/posts/internal-ssd-vs-external-ssd-for-students-running-out-of-storage.html"
     }
   ]
 }
