@@ -3,11 +3,6 @@
   "consecutive_failures": 0,
   "queue": [
     {
-      "title": "What Hardware Specs Actually Matter for Coding Students on a Budget",
-      "keyword": "best laptop specs for programming students",
-      "format": "how-to"
-    },
-    {
       "title": "Essential Accessories to Improve Laptop Ergonomics in Small Hostel Desks",
       "keyword": "ergonomic laptop accessories for hostel",
       "format": "how-to"
@@ -408,6 +403,11 @@
       "title": "Internal SSD vs External SSD for Students Running Out of Storage",
       "date": "2026-12-24",
       "url": "https://agents-multi.github.io/money-agnets/posts/internal-ssd-vs-external-ssd-for-students-running-out-of-storage.html"
+    },
+    {
+      "title": "What Hardware Specs Actually Matter for Coding Students on a Budget",
+      "date": "2026-12-25",
+      "url": "https://agents-multi.github.io/money-agnets/posts/what-hardware-specs-actually-matter-for-coding-students-on-a-budget.html"
     }
   ]
 }
