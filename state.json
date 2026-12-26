@@ -3,11 +3,6 @@
   "consecutive_failures": 0,
   "queue": [
     {
-      "title": "Essential Accessories to Improve Laptop Ergonomics in Small Hostel Desks",
-      "keyword": "ergonomic laptop accessories for hostel",
-      "format": "how-to"
-    },
-    {
       "title": "Should Students Upgrade RAM or Storage First for Better Multitasking?",
       "keyword": "ram vs storage upgrade for student laptop",
       "format": "comparison"
@@ -408,6 +403,11 @@
       "title": "What Hardware Specs Actually Matter for Coding Students on a Budget",
       "date": "2026-12-25",
       "url": "https://agents-multi.github.io/money-agnets/posts/what-hardware-specs-actually-matter-for-coding-students-on-a-budget.html"
+    },
+    {
+      "title": "Essential Accessories to Improve Laptop Ergonomics in Small Hostel Desks",
+      "date": "2026-12-26",
+      "url": "https://agents-multi.github.io/money-agnets/posts/essential-accessories-to-improve-laptop-ergonomics-in-small-hostel-desks.html"
     }
   ]
 }
