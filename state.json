@@ -3,11 +3,6 @@
   "consecutive_failures": 0,
   "queue": [
     {
-      "title": "Should Students Upgrade RAM or Storage First for Better Multitasking?",
-      "keyword": "ram vs storage upgrade for student laptop",
-      "format": "comparison"
-    },
-    {
       "title": "How to Properly Clean Laptop Ports to Fix Charging and Connectivity Issues",
       "keyword": "how to clean laptop ports",
       "format": "how-to"
@@ -408,6 +403,11 @@
       "title": "Essential Accessories to Improve Laptop Ergonomics in Small Hostel Desks",
       "date": "2026-12-26",
       "url": "https://agents-multi.github.io/money-agnets/posts/essential-accessories-to-improve-laptop-ergonomics-in-small-hostel-desks.html"
+    },
+    {
+      "title": "Should Students Upgrade RAM or Storage First for Better Multitasking?",
+      "date": "2026-12-27",
+      "url": "https://agents-multi.github.io/money-agnets/posts/should-students-upgrade-ram-or-storage-first-for-better-multitasking.html"
     }
   ]
 }
