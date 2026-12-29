@@ -1,13 +1,7 @@
 {
   "paused": false,
   "consecutive_failures": 0,
-  "queue": [
-    {
-      "title": "Mouse vs Touchpad for Long-Form Academic Writing",
-      "keyword": "mouse vs trackpad for long writing",
-      "format": "comparison"
-    }
-  ],
+  "queue": [],
   "published": [
     {
       "title": "Best Laptops Under \u20b930,000 for Engineering Students in India (2024)",
@@ -408,6 +402,11 @@
       "title": "How to Properly Clean Laptop Ports to Fix Charging and Connectivity Issues",
       "date": "2026-12-28",
       "url": "https://agents-multi.github.io/money-agnets/posts/how-to-properly-clean-laptop-ports-to-fix-charging-and-connectivity-issues.html"
+    },
+    {
+      "title": "Mouse vs Touchpad for Long-Form Academic Writing",
+      "date": "2026-12-29",
+      "url": "https://agents-multi.github.io/money-agnets/posts/mouse-vs-touchpad-for-long-form-academic-writing.html"
     }
   ]
 }
