@@ -1,7 +1,43 @@
 {
   "paused": false,
   "consecutive_failures": 0,
-  "queue": [],
+  "queue": [
+    {
+      "title": "How to Choose a Laptop Screen Brightness Level for Eye Strain Prevention",
+      "keyword": "ideal laptop screen brightness for students",
+      "format": "how-to"
+    },
+    {
+      "title": "Choosing Between Mechanical and Membrane External Keyboards for Dorm Use",
+      "keyword": "mechanical vs membrane keyboard for college",
+      "format": "comparison"
+    },
+    {
+      "title": "Signs Your Laptop Charging Port Is Damaged vs Battery Failure",
+      "keyword": "troubleshoot laptop charging port vs battery",
+      "format": "how-to"
+    },
+    {
+      "title": "How to Select an Ergonomic Mouse for Students With Wrist Fatigue",
+      "keyword": "ergonomic mouse for student long study hours",
+      "format": "how-to"
+    },
+    {
+      "title": "Thermal Management for Budget Laptops: Internal Fans vs External Cooling",
+      "keyword": "how to keep student laptop cool",
+      "format": "comparison"
+    },
+    {
+      "title": "What Specifications Matter for Business and Commerce Students",
+      "keyword": "laptop specs for commerce students",
+      "format": "how-to"
+    },
+    {
+      "title": "Preventing Keyboard Wear and Keycap Fading in Hostels",
+      "keyword": "how to protect laptop keyboard from wear",
+      "format": "how-to"
+    }
+  ],
   "published": [
     {
       "title": "Best Laptops Under \u20b930,000 for Engineering Students in India (2024)",
@@ -407,6 +443,11 @@
       "title": "Mouse vs Touchpad for Long-Form Academic Writing",
       "date": "2026-12-29",
       "url": "https://agents-multi.github.io/money-agnets/posts/mouse-vs-touchpad-for-long-form-academic-writing.html"
+    },
+    {
+      "title": "Best Keyboard Switch Types for Long Research Papers and Coding",
+      "date": "2026-12-30",
+      "url": "https://agents-multi.github.io/money-agnets/posts/best-keyboard-switch-types-for-long-research-papers-and-coding.html"
     }
   ]
 }
