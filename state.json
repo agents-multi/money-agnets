@@ -3,11 +3,6 @@
   "consecutive_failures": 0,
   "queue": [
     {
-      "title": "How to Choose a Laptop Screen Brightness Level for Eye Strain Prevention",
-      "keyword": "ideal laptop screen brightness for students",
-      "format": "how-to"
-    },
-    {
       "title": "Choosing Between Mechanical and Membrane External Keyboards for Dorm Use",
       "keyword": "mechanical vs membrane keyboard for college",
       "format": "comparison"
@@ -448,6 +443,11 @@
       "title": "Best Keyboard Switch Types for Long Research Papers and Coding",
       "date": "2026-12-30",
       "url": "https://agents-multi.github.io/money-agnets/posts/best-keyboard-switch-types-for-long-research-papers-and-coding.html"
+    },
+    {
+      "title": "How to Choose a Laptop Screen Brightness Level for Eye Strain Prevention",
+      "date": "2026-12-31",
+      "url": "https://agents-multi.github.io/money-agnets/posts/how-to-choose-a-laptop-screen-brightness-level-for-eye-strain-prevention.html"
     }
   ]
 }
