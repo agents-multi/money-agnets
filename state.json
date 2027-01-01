@@ -1,12 +1,7 @@
 {
   "paused": false,
-  "consecutive_failures": 0,
+  "consecutive_failures": 1,
   "queue": [
-    {
-      "title": "Choosing Between Mechanical and Membrane External Keyboards for Dorm Use",
-      "keyword": "mechanical vs membrane keyboard for college",
-      "format": "comparison"
-    },
     {
       "title": "Signs Your Laptop Charging Port Is Damaged vs Battery Failure",
       "keyword": "troubleshoot laptop charging port vs battery",
