@@ -1,6 +1,6 @@
 {
   "paused": false,
-  "consecutive_failures": 1,
+  "consecutive_failures": 0,
   "queue": [
     {
       "title": "Signs Your Laptop Charging Port Is Damaged vs Battery Failure",
@@ -443,6 +443,11 @@
       "title": "How to Choose a Laptop Screen Brightness Level for Eye Strain Prevention",
       "date": "2026-12-31",
       "url": "https://agents-multi.github.io/money-agnets/posts/how-to-choose-a-laptop-screen-brightness-level-for-eye-strain-prevention.html"
+    },
+    {
+      "title": "Choosing Between Mechanical and Membrane External Keyboards for Dorm Use",
+      "date": "2027-01-02",
+      "url": "https://agents-multi.github.io/money-agnets/posts/choosing-between-mechanical-and-membrane-external-keyboards-for-dorm-use.html"
     }
   ]
 }
